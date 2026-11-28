@@ -21,7 +21,6 @@ import Footer from "./components/footer.jsx";
 import AdminRoute from "./components/Admin/AdminRoute.jsx";
 
 
-
 export default function App() {
     return (
         <BrowserRouter>
@@ -46,7 +45,6 @@ export default function App() {
                     <Route path="manage-timeslots" element={<AdminManageTimeslots />} />
                     <Route path="manage-slot-capacity" element={<AdminManageSlotCapacityPage />} />
                     <Route path="manage-promotion-tracking" element={<AdminManagePTPage />} />
-
                 </Route>
 
                 {/* Anything else (404) */}
