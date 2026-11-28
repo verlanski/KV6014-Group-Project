@@ -29,7 +29,6 @@ export default function AdminPage() {
             <ManagementButton label="Manage slot capacity" to="/admin/manage-slot-capacity" />
             <ManagementButton label="Manage promotion tracking" to="/admin/manage-promotion-tracking" />
           </div>
-
           <div className="md:col-span-2">
             <MetricsBarChart />
           </div>

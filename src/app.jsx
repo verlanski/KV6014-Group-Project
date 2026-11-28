@@ -21,7 +21,7 @@ import Footer from "./components/footer.jsx";
 import AdminRoute from "./components/Admin/AdminRoute.jsx";
 
 
-export default function App() {
+export default function App () {
     return (
         <BrowserRouter>
         <div className="min-h-screen flex flex-col">
