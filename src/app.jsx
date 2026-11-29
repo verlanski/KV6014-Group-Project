@@ -9,7 +9,7 @@ import AboutCCPage from "./pages/AboutCCPage";
 import AdminManageBookingsPage from "./pages/AdminManageBookingsPage";
 import AdminManageTimeslots from "./pages/AdminManageTimeslotsPage.jsx";
 import AdminManageSlotCapacityPage from "./pages/AdminManageSlotCapacityPage.jsx";
-import AdminManageCLPage from "./pages/AdminManageCLPage.jsx";
+import AdminManagePTPage from "./pages/AdminManagePTPage.jsx";
 import Confirmation from "./pages/Confirmation";
 
 import NotFoundPage from "./pages/NotFound";
@@ -19,7 +19,6 @@ import { BrowserRouter, Routes, Route } from "react-router";
 import Header from "./components/header.jsx";
 import Footer from "./components/footer.jsx";
 import AdminRoute from "./components/Admin/AdminRoute.jsx";
-
 
 
 export default function App () {
@@ -45,7 +44,7 @@ export default function App () {
                     <Route path="manage-bookings" element={<AdminManageBookingsPage />} />
                     <Route path="manage-timeslots" element={<AdminManageTimeslots />} />
                     <Route path="manage-slot-capacity" element={<AdminManageSlotCapacityPage />} />
-                    <Route path="manage-community-leaders" element={<AdminManageCLPage />} />
+                    <Route path="manage-promotion-tracking" element={<AdminManagePTPage />} />
                 </Route>
 
                 {/* Anything else (404) */}

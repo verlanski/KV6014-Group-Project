@@ -22,8 +22,10 @@ router.get("/appointments/booked", adminController.getBookedAppointments);
 router.get("/appointments/:id", adminController.getAppointment);
 
 
+
 //POST, PATCH, DELETE ROUTES
 router.post("/slots", adminController.createSlot);
+router.post("/campaigns", adminController.createCampaign);
 router.patch("/slots/:id", adminController.updateSlot);
 router.delete("/slots/:id", adminController.deleteSlot);
 router.patch("/appointments/:id/status", adminController.updateAppointmentStatus);
