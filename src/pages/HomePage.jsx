@@ -41,10 +41,10 @@ export default function HomePage() {
         <section className="home-section">
           <h2 className="section-label">Our upcoming event</h2>
           <div className="section-content">
-            <p className="event-slots"><strong>Slots Left: {availableSlots}</strong></p>  {/*This will be dynamically generated from the admin dashboard. Left blank for now*/}
-            <p><strong>Location: [PLACEHOLDER - Needs to be dynamic]</strong></p>                            {/*Same as above^^*/}
-            <p><strong>Date: [PLACEHOLDER - Needs to be dynamic]</strong></p>                                {/*Same as above^^*/}
-            <p><strong>Time: [PLACEHOLDER - Needs to be dynamic]</strong></p>                                {/*Same as above^^*/}
+            <p className="event-slots"><strong>Slots Left: 32</strong></p>           {/*This will be dynamically generated from the admin dashboard. Left blank for now*/}
+            <p><strong>Location: Newcastle City Center</strong></p>                  {/*Same as above^^*/}
+            <p><strong>Date: 06/12/2026</strong></p>                                 {/*Same as above^^*/}
+            <p><strong>Time: 9:00 - 16:00</strong></p>                               {/*Same as above^^*/}
 
             <div className="event-buttons">
               <button label="Register" onClick={() => window.location.href = '/register'}>
