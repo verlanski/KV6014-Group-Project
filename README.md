@@ -66,3 +66,11 @@ When a user logs in, the API returns a token. The frontend sends it with every p
 | PATCH | `/api/admin/slots/:id` | Admin | Update a time slot |
 | DELETE | `/api/admin/slots/:id` | Admin | Delete a time slot |
 | POST | `/api/admin/campaigns` | Admin | Add a promotion campaign |
+
+## Links
+
+### GitHub Repo
+https://github.com/verlanski/KV6014-Group-Project
+### Deployed URL
+https://kv-6014-group-project.vercel.app/
+
