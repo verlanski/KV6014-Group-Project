@@ -10,11 +10,9 @@ To run it locally, see **[README_HOW_TO_RUN.md](README_HOW_TO_RUN.md)**.
 
 ```
 React frontend (localhost:5173)
-        │  HTTP requests + login token
-        ▼
+↓ 
 Express API (localhost:3000)
-        │
-        ▼
+↓
 Supabase (database + authentication)
 ```
 
@@ -70,7 +68,9 @@ When a user logs in, the API returns a token. The frontend sends it with every p
 ## Links
 
 ### GitHub Repo
+↓
 https://github.com/verlanski/KV6014-Group-Project
 ### Deployed URL
+↓
 https://kv-6014-group-project.vercel.app/
 
